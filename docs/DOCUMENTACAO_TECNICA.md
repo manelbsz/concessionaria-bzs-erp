@@ -3,6 +3,7 @@
 **Instituição:** Universidade Federal do Agreste de Pernambuco (UFAPE)  
 **Disciplina:** Sistemas de Informação — 1ª Verificação de Aprendizagem (1ª VA)  
 **Docente:** Prof. Dr. Assuero Ximenes  
+**Discente / Autor:** Emanuel Bezerra Santos  
 **Sistema:** Concessionária BzS ERP (Dealer Management System)  
 **Acesso em Produção:** https://concessionaria-bzs-erp-mwgkd3apw6bqdlzljgvfww.streamlit.app/  
 **Repositório:** https://github.com/manelbsz/concessionaria-bzs-erp  

@@ -2,6 +2,7 @@
 
 - **Sistema em Produção (Streamlit Cloud):** https://concessionaria-bzs-erp-mwgkd3apw6bqdlzljgvfww.streamlit.app/
 - **Repositório GitHub:** https://github.com/manelbsz/concessionaria-bzs-erp
+- **Autor:** Emanuel Bezerra Santos
 - **Docente:** Prof. Dr. Assuero Ximenes
 
 ERP modular desenvolvido em **Python + Streamlit + PostgreSQL (Supabase)** com autenticação **Google OAuth 2.0** e transações atômicas executadas diretamente no banco de dados (PL/pgSQL via `supabase.rpc`).
