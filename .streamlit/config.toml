@@ -4,6 +4,3 @@ primaryColor = "#344D0E"
 backgroundColor = "#f8fafc"
 secondaryBackgroundColor = "#f1f5f9"
 textColor = "#1e293b"
-
-[client]
-showSidebarNavigation = false
