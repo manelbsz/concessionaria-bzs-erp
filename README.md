@@ -1,6 +1,10 @@
 # Concessionária BzS ERP · UFAPE (Sistemas de Informação · 1ª VA)
 
-ERP modular desenvolvido em **Python + Streamlit + PostgreSQL (Supabase)** com autenticação **Google OAuth** e transações atômicas executadas diretamente no banco de dados (PL/pgSQL via `supabase.rpc`).
+- **Sistema em Produção (Streamlit Cloud):** https://concessionaria-bzs-erp-mwgkd3apw6bqdlzljgvfww.streamlit.app/
+- **Repositório GitHub:** https://github.com/manelbsz/concessionaria-bzs-erp
+- **Docente:** Prof. Dr. Assuero Ximenes
+
+ERP modular desenvolvido em **Python + Streamlit + PostgreSQL (Supabase)** com autenticação **Google OAuth 2.0** e transações atômicas executadas diretamente no banco de dados (PL/pgSQL via `supabase.rpc`).
 
 Todos os registros possuem `created_at` (e histórico de mudanças de status de veículos por trigger), sem exclusão física (`ON DELETE RESTRICT` + `ativo = false`), mantendo a base íntegra e pronta para o dashboard de Business Intelligence (BI) da 2ª VA.
 
