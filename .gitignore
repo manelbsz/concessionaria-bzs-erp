@@ -1,0 +1,10 @@
+# Segredos e ambiente local
+.streamlit/secrets.toml
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.zip
+.DS_Store
+Thumbs.db
