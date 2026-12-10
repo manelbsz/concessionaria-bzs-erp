@@ -1,5 +1,4 @@
 # Dependências do Concessionária BzS ERP (Streamlit Community Cloud & local)
 streamlit>=1.42.0
-Authlib>=1.3.2
 supabase>=2.10.0
 pandas>=2.2.0

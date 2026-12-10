@@ -60,8 +60,8 @@ Como a API REST do Supabase executa cada chamada como uma transação independen
 1. Acesse [Google Cloud Console > APIs & Services > Credentials](https://console.cloud.google.com/apis/credentials).
 2. Crie um **OAuth 2.0 Client ID** do tipo **Web application**.
 3. Em **Authorized redirect URIs**, adicione:
-   - Local: `http://localhost:8501/oauth2callback`
-   - Streamlit Community Cloud: `https://SEU-APP.streamlit.app/oauth2callback`
+   - Local: `http://localhost:8501`
+   - Streamlit Community Cloud: `https://SEU-APP.streamlit.app`
 4. Copie o **Client ID** e o **Client Secret**.
 
 ---
